@@ -14,6 +14,11 @@ This branch prepares the repository's legacy upstream-notification monitor for r
 
 Admin and VidMax Ultra now use their independent live upstream checks for notification/status information. The old daily snapshot is no longer an authoritative input and must not be reintroduced as a fallback.
 
+## Historical scheduled-run evidence
+
+On 29 November 2026, GitHub Actions workflow run #9 completed successfully on `main` with the `Scheduled` event. GitHub reported a runtime of 14 seconds. This confirms that the legacy monitor's native scheduled workflow executed successfully before retirement and closes the previously pending scheduled-run acceptance evidence for C5-01.
+
+The scheduled workflow refreshed `upstream-status.json`, producing main commit `a44d5bec810a2912956c197776d70a332112576d`. This historical evidence is retained for audit purposes; it does not change the approved decision to retire the snapshot system.
 ## What remains unchanged
 
 This retirement does **not** change the VidMax component-release distribution or publishing system:
