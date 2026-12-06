@@ -1,1 +1,1 @@
-{"schema_version":1,"environment":"development","revision":16,"updated_utc":"2026-12-06T17:58:44.000Z","editions":{"Standard":{"channel":"Production","enabled":true,"revision":3},"Ultra":{"channel":"Production","enabled":true,"revision":3}}}
+{"schema_version":1,"environment":"development","revision":18,"updated_utc":"2026-12-06T17:59:09.000Z","editions":{"Standard":{"channel":"Production","enabled":false,"revision":4},"Ultra":{"channel":"Production","enabled":true,"revision":3}}}
